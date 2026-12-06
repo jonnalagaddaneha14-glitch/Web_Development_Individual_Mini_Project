@@ -1,1 +1,0 @@
-# Web_Development_Individual_Mini_Project
